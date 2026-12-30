@@ -1,0 +1,17 @@
+# Add project specific R8 rules here.
+
+# Gson serialization keep rules
+-keepattributes *Annotation*,Signature,InnerClasses,EnclosingMethod
+-keep class com.example.demoinstagram.model.** { *; }
+
+# Retrofit service interfaces and models
+-keep class com.example.demoinstagram.network.** { *; }
+-keepattributes MethodParameters
+
+# Glide image loading
+-keep public class * implements com.bumptech.glide.module.GlideModule { *; }
+-keep public class * extends com.bumptech.glide.module.AppGlideModule { *; }
+-keep public enum com.bumptech.glide.load.ImageHeaderParser$** { *; }
+
+# Supabase serialization & Android components
+-keep class com.example.demoinstagram.** { *; }
